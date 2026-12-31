@@ -20,7 +20,10 @@
 ```
 claude -p "Run the miaosuan skill over yesterday's activity. \
 Sources: git log since yesterday, TODO.md, notes/inbox.md. \
-Post the report to <where you read it>."
+Save the report to reports/ with today's date." \
+  --allowedTools "Edit(/$PWD/strategy/**),Edit(/$PWD/reports/**)"
 ```
+
+The last line matters: a scheduled run has nobody to press "allow", so without it Claude Code refuses to write, no report is saved and your `strategy/` files stay as they were. It allows edits in `strategy/` and `reports/` only; add nothing wider for an unattended run. `$PWD` is your workspace folder, so start the command from there (in cron: `cd /path/to/workspace && claude -p …`).
 
 5. **Answer in one word.** When a decision digest appears, reply with the literal option (`go` / `hold` / …). That's the whole point.

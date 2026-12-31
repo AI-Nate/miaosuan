@@ -115,6 +115,10 @@ miaosuan is the distilled, sanitized version of the daily strategy-review loop b
 
 庙算是 **[AI Nate](https://ai-nate.com)** 真实「一人公司」背后那套每日战略复盘循环的提炼与脱敏版——先在一家真公司的生产环境里天天跑,跑通了才开源。运行时是我们的;**这套 harness 和 doctrine 规范是你的:MIT(skill/代码)、CC-BY-4.0(doctrine 包)。**
 
+The same founder makes [Ipsion](https://ipsion.ai/?utm_source=github&utm_medium=oss&utm_campaign=miaosuan), a hosted team of AI agents that research, write and follow up for you. miaosuan is a separate, free tool: you do not need Ipsion to use it. More free tools: [Ipsion Labs](https://ipsion.ai/labs/?utm_source=github&utm_medium=oss&utm_campaign=miaosuan).
+
+同一位创始人也在做 [Ipsion](https://ipsion.ai/?utm_source=github&utm_medium=oss&utm_campaign=miaosuan):一支托管的 AI 智能体团队,帮你调研、写作、跟进。庙算是独立的免费工具,不用 Ipsion 也能用。更多免费工具:[Ipsion Labs](https://ipsion.ai/labs/?utm_source=github&utm_medium=oss&utm_campaign=miaosuan)。
+
 ## Learn to build this — join AI Superpower / 加入 AI 超能力社区
 
 The harness hands you the loop; **wiring it into how you actually run things — which lenses to trust, what to escalate, when to let a decision wait — is a craft you learn faster alongside people already doing it.** **AI Superpower** is our community for learning and building with AI. Get the full walkthrough of how a real strategy-review loop is wired end-to-end, trade doctrine packs with other builders, and build alongside a live cohort.

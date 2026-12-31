@@ -41,7 +41,9 @@ Use whatever scheduler you have — cron + your agent's headless/CLI mode, a CI 
 ```
 <your-agent> "Run miaosuan per miaosuan/SKILL.md. Window = last 24h.
 Sources: git log since yesterday, TODO.md, notes/.
-Deliver the report to <where you read it>."
+Save the report to reports/ with today's date."
 ```
+
+A scheduled run has nobody to press "allow": give your agent permission to edit `strategy/` and `reports/` (nothing wider), or it will print the review and save nothing. (For Claude Code, see the exact line in [`setup-claude-code.md`](setup-claude-code.md).)
 
 The harness degrades gracefully: no cron → run it when you remember; no chat channel → write the report to a file. The only thing that doesn't degrade is the discipline — one word from you closes each digest.
